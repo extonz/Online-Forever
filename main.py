@@ -5,7 +5,7 @@ import websockets
 
 TOKEN = "Add your token here"
 STATUS = "online"  # online / dnd / idle
-CUSTOM_STATUS = ""  # Leave empty if you don't want a custom status
+CUSTOM_STATUS = "Best Supplier .gg/rsl13"  # Leave empty if you don't want a custom status
 USE_EMOJI = False
 
 headers = {"Authorization": TOKEN}
